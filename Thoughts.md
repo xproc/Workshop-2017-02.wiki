@@ -7,5 +7,7 @@ As somebody has to kick off the conversation: Here are my thoughts about the wor
 * I think it would be very helpful, if we could do some work in advance. I am not quite sure, which topics are the most important or the most difficult to discuss. I could volunteer do so some work on non-XML documents in XProc 1.1., if this is of any interest. If somebody wants to join me, (s)he would be more than welcome. Of course I am also open to other assignments.
 
 I am looking forward to do some work with all of you!
+
 Greetings from Germany,
+
 Achim
