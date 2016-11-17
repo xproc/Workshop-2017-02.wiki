@@ -12,6 +12,8 @@ Greetings from Germany,
 
 Achim
 
+---------------------------------------------------------
+
 Not sure this is the place to add my thoughts... 
 * I concur on the "two" days in order to get some work done
 * I kinda like Gerrit's offer to have the two days in Leipzig, have never been there and I heard they have "Lerche" :-)
