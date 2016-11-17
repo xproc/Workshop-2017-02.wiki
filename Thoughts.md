@@ -17,8 +17,8 @@ Achim
 Not sure this is the place to add my thoughts... 
 * I concur on the "two" days in order to get some work done
 * I kinda like Gerrit's offer to have the two days in Leipzig, have never been there and I heard they have "Lerche" :-)
-* Not sure it would make a difference for peoples opinion on the location
-Leipzig - Prague is a three hours drive, I tend to drive to Prague next year as I usually do
+* Not sure it would make a difference for peoples opinion on the location but...
+Leipzig - Prague is a three hours drive, I tend to drive to Prague next year as I usually do and 
 I can offer 4 seats comfortably in the car for the travel Leipzig - Prague on the evening of February 8th
 * Happy to take up some reading / testing /discussing work as a preparation of the workshop
 Best regards
