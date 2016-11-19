@@ -23,3 +23,10 @@ I can offer 4 seats comfortably in the car for the travel Leipzig - Prague on th
 * Happy to take up some reading / testing /discussing work as a preparation of the workshop
 Best regards
 Geert
+
+---------------------------------------------------------
+
+We stand by our offer to host the meeting in Leipzig. For visitors from outside the Schengen area, they only need a single visa for Germany and Czechia. There’s a Ryanair connection to Leipzig from Stansted, but otherwise the abundant international connections to Berlin (1 hr by train) or Frankfurt (3 hrs by train) will do. From Leipzig to Prague will be a mere 2.5 hrs ride if the [D8 motorway](https://en.wikipedia.org/wiki/D8_motorway_(Czech_Republic)) is finally opened (and if you can restrain yourselves from nibbling the 200 [Leipzig larks](https://en.wikipedia.org/wiki/Leipziger_Lerche) that will travel with us). Since some of us will go by train, there will be some places left in my car, in Geerts car, and maybe also in Philipp’s car. Otherwise, we can rent a van or some can go by bus or train. Leipzig has a night life that is almost on par with Prague’s, and there is always music in the air in the city of Bach and Mendelssohn. For example, on [Feb. 7](https://www.gewandhausorchester.de/en/schedule/), my friend Wolfram Strasser, a Gewandhaus Orchestra horn player, is giving an “After Work Concert” together with 11 other horn players, as it seems. After that, we can have an “after after work concert beer” at [Moritzbastei](https://en.wikipedia.org/wiki/Moritzbastei), a student club that Angela Merkel helped unearth when she was a physics student in Leipzig. Accommodation is affordable in Leipzig, and at le-tex, we have meeting rooms, projectors, wifi, decent coffee, … at your disposal for free. Also Leipziger Lerchen with the coffee, if that is what it takes to lure you in. So I’m suggesting that we hold the meeting on Feb. 7 and 8 in Leipzig.
+
+Gerrit (2016-11-19)
+
