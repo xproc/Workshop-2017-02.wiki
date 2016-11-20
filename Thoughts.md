@@ -30,3 +30,8 @@ We stand by our offer to host the meeting in Leipzig. For visitors from outside 
 
 Gerrit (2016-11-19)
 
+---------------------------------------------------------
+Sounds like a very good plan to me. Thanks Gerrit!
+So: Can we agree on Leipzig as a venue and on Feb. 7 and 8?
+
+Achim (2016-11-20)
