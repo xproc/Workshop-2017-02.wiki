@@ -37,7 +37,7 @@ So: Can we agree on Leipzig as a venue and on Feb. 7 and 8?
 Achim (2016-11-20)
 
 ----------------------------------------------------------
-From a mail von xproc-dev by Jirka Kosek:
+From a mail on xproc-dev by Jirka Kosek:
 
 I see that workshop is going to be in Leipzig. I highly recommend to
 visit this city. However if for some reason you decide that Prague will
