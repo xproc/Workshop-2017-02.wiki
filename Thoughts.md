@@ -49,5 +49,4 @@ what will be next directions for XProc that will be presented during the
 conference. Deal? :-)
 
 Cheers,
-
-				Jirka
+Jirka
