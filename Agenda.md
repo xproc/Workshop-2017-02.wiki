@@ -1,9 +1,11 @@
 ## Proposed daily schedule
 
+```text
 09:00 - Gather and setup laptops, etc.
 09:30 - Workshop begins
 13:00 - Lunch
 17:00 - Wrap up for the day
+```
 
 The conference may not be able to provide coffee or lunch, so we'll plan to forage for ourselves.
 
