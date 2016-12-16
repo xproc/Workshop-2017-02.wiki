@@ -50,3 +50,8 @@ conference. Deal? :-)
 
 Cheers,
 Jirka
+----------------------
+Update 2016-12-16: It will be in Prague (on Feb. 7/8) since it was more convenient 
+for some participants and because Jirka managed to secure a meeting room
+at no charge in Prague. See [Venue](https://github.com/xproc/Workshop-2017-02/wiki/Venue)
+for details.
