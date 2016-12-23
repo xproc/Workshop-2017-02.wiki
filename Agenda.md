@@ -16,5 +16,7 @@ The conference may not be able to provide coffee or lunch, so we'll plan to fora
 * Brief review of the previous workshop minutes
 * Review of the current working drafts
 * Review of open issues
+* Proposed list of issues that warrant face-to-face time:
+  * How to improve debugging, e.g. [@cx:message](https://github.com/xproc/1.1-specification/issues/29)
 * Next steps
 * Adjourned
