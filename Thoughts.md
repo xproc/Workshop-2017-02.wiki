@@ -55,3 +55,5 @@ Update 2016-12-16: It will be in Prague (on Feb. 7/8) since it was more convenie
 for some participants and because Jirka managed to secure a meeting room
 at no charge in Prague. See [Venue](https://github.com/xproc/Workshop-2017-02/wiki/Venue)
 for details.
+---------------
+Topic notice, Henry S. Thompson, 2017-01-17:  I'll be there, and propose we spend at least some f2f time talking about the flow model/abstract API/virtual machine that we might use to try to talk about what pipelines in V2 actually _are_, as opposed to how they are notated.  I know Norm has some new ideas about this, and they are surprisingly close to what I had hoped to talk about in September but never got to...
