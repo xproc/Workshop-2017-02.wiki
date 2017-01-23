@@ -112,7 +112,7 @@ can be very confusing, because it is not clear, whether the value does not match
 I think we all once (or even more often) ran into an error raised because of an unbound parameter port on `p:xslt`, even though we know our stylesheet not to have any parameters. And we all may recall the problems explaining the differences between a regular port and a parameter port. This all is gone: Instead of magical parameter ports, `p:xslt` now has an _option_ called "parameters" and this takes any "map(xs:QName,item())" as its value. Maps are also used on the following standard library steps:
 
 - p:parameters,
-- p:set-propeties,
+- p:set-properties,
 - p:xslt,
 - p:hash,
 - p:template,
