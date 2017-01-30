@@ -13,6 +13,7 @@ The conference may not be able to provide coffee or lunch, so we'll plan to fora
 
 * Introductions
 * Review of the agenda
+  * Proposed: Review of the test suite mechanics
 * Brief review of the previous workshop minutes
 * Review of the current working drafts
 * Review of open issues
