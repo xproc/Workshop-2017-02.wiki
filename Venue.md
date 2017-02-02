@@ -4,4 +4,6 @@ Meeting will be in the room NB 468. This room is in the same building (so called
 
 Projector, WiFi connectivity, coffee, tea and small refreshments will be provided. Also air, electricity and tap water will be there.
 
+There are a lot of navigation tables and pointers at the campus so keep trying if you get lost. In emergency you can call Jirka at +420 604 924 664.
+
 
