@@ -258,6 +258,9 @@ In addition to this known standard library steps there are two new steps special
 
 Now this list of steps able to handle non-XML documents is surely not amazing. The full power of the new document concept will unfold with additional steps either in the standard step library or with customer implemented steps.
 
+
+WARNING: The rest of this paper comments on the state of the discussion before 2017-02-07. Having made great progress, it is conceptional obsolete, interesting only for historical reasons.
+
 === Some problems with non-XML documents: A use case
 
 While the new concept of document, comprising XML and non-XML documents likewise, is pretty straightforward and convincing, I think there are still some problems in processing non-XML documents in XProc 1.1. To demonstrate these problems and to present possible solutions, let us look at a use case:
