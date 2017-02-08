@@ -1,6 +1,4 @@
-## Henry S. Thompson
-## 8 Feb 2017
-## Copyright © 2016 Henry S. Thompson CC-BY-SA
+Henry S. Thompson, 8 Feb 2017, Copyright © 2016 Henry S. Thompson CC-BY-SA
 
 1. What was true in 1.0?
 
